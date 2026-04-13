@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>João Cunha | Portfólio SESI/SENAI</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">João<span>.Cunha</span></div>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#historia">Minha Trajetória</a>
+            <a href="#projetos">Projetos</a>
+            <a href="javascript:void(0)" id="btn-tema" style="font-size: 1.2rem; margin-left: 2rem;">
+                <i class="fas fa-sun"></i>
+            </a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-text reveal">
+                <div class="impact-tag">Estudante SESI / Jovem Talento</div>
+                <h1>Pronto para inovar no <span>Mundo do Trabalho.</span></h1>
+                <p>Olá, sou o João Cunha, tenho 16 anos. Movido por novos desafios, busco aplicar minha adaptabilidade e sede de aprendizado na criação de soluções reais.</p>
+                <div style="display: flex; gap: 1rem; justify-content: inherit; flex-wrap: wrap;">
+                    <a href="#historia" class="btn btn-primary">Minha Trajetória <i class="fas fa-arrow-right"></i></a>
+                    <a href="#projetos" class="btn btn-outline">Mundo do Trabalho</a>
+                </div>
+            </div>
+            <div class="image-container reveal">
+                <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=800&auto=format&fit=crop" alt="Foto de João Cunha">
+            </div>
+        </section>
+
+        <section class="story-section" id="historia">
+            <h2 class="reveal" style="font-size: 2.2rem; margin-bottom: 2rem; text-align: center;">De Brasília para Itajaí: <span style="color: var(--primary);">Adaptação e Foco</span></h2>
+            
+            <div class="story-grid">
+                <div class="story-card reveal">
+                    <h3><i class="fas fa-map-marker-alt" style="color: var(--primary); margin-right: 10px;"></i> Adaptabilidade</h3>
+                    <p style="color: var(--text-dim); margin-top: 1rem;">Nasci em Brasília, mas Itajaí é onde passei os últimos 12 anos. Mudar de cidade cedo me ensinou a não ter medo do novo — uma das melhores decisões da minha vida.</p>
+                </div>
+
+                <div class="story-card reveal">
+                    <h3><i class="fas fa-users" style="color: var(--primary); margin-right: 10px;"></i> Aprendizado</h3>
+                    <p style="color: var(--text-dim); margin-top: 1rem;">Minha base é fortalecida pelas pessoas ao meu redor. Estudar no SESI este ano abriu portas para aprender com grandes professores e estar pronto para a próxima jornada.</p>
+                </div>
+            </div>
+        </section>
+
+        <section style="padding: 100px 8%; text-align: center;" id="projetos">
+            <h2 class="reveal" style="font-size: 2.5rem; margin-bottom: 1rem;">Mundo do Trabalho</h2>
+            <p class="reveal" style="color: var(--text-dim); margin-bottom: 3rem;">Projetos e soluções em desenvolvimento no ambiente SESI/SENAI.</p>
+            
+            <div style="padding: 4rem; border: 1px dashed var(--border); border-radius: 20px; color: var(--text-dim);" class="reveal">
+                <i class="fas fa-laptop-code" style="font-size: 3rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                <h3>Espaço reservado para Projetos Técnicos</h3>
+                <p>Aqui entrarão os cases de sucesso e atividades do Hackathon/SENAI.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <h2 class="logo" style="margin-bottom: 1rem;">João<span>.Cunha</span></h2>
+        <p style="color: var(--text-dim); font-size: 0.9rem;">
+            &copy; 2026 - Desenvolvido no Desafio de Inovação SENAI.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
